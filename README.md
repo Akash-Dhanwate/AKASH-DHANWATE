@@ -1,161 +1,126 @@
-<!-- Hero Banner -->
+<!-- PROFILE HERO | Static local SVGs, no external image service -->
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/hero-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" alt="Akash Dhanwate — Build with intent. A dimensional glass AD monogram." width="100%">
+  <source media="(max-width: 600px)" srcset="./profile-assets/hero-mobile.svg">
+  <img src="./profile-assets/hero.svg" alt="Akash Dhanwate — AI, data and software. Build. Learn. Iterate." width="100%">
 </picture>
 
-<!-- Social & Contact Pills -->
 <p align="center">
-  <a href="mailto:akashdhanawate117@gmail.com"><img src="./assets/links/email.svg" alt="Email Akash Dhanwate" height="37" width="132"></a>
-  <a href="https://www.linkedin.com/in/4kashdhanwate"><img src="./assets/links/linkedin.svg" alt="Connect with Akash on LinkedIn" height="37" width="132"></a>
-  <a href="https://github.com/Akash-Dhanwate"><img src="./assets/links/github.svg" alt="Explore Akash’s GitHub repositories" height="37" width="132"></a>
-  <a href="https://x.com/akash_dhanwate7"><img src="./assets/links/x.svg" alt="Follow Akash on X" height="37" width="146"></a>
+  <a href="https://akash-signal-lab.akash-0680.chatgpt.site/"><img src="./profile-assets/links/portfolio.svg" alt="Visit my portfolio" width="145" height="40"></a>
+  <a href="https://www.linkedin.com/in/4kashdhanwate"><img src="./profile-assets/links/linkedin.svg" alt="Connect on LinkedIn" width="145" height="40"></a>
+  <a href="mailto:akashdhanawate117@gmail.com"><img src="./profile-assets/links/email.svg" alt="Email me" width="145" height="40"></a>
+  <a href="https://x.com/akash_dhanwate7"><img src="./profile-assets/links/x.svg" alt="Find me on X" width="145" height="40"></a>
 </p>
 
-<br />
+<p align="center"><b>Open to software engineering and machine learning internships · India</b></p>
 
-## About Me
+<!-- OPTIONAL RÉSUMÉ: upload profile-assets/resume.pdf, then uncomment this line.
+<p align="center"><a href="./profile-assets/resume.pdf"><b>View résumé ↗</b></a></p>
+-->
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/about-mobile.svg">
-  <img src="./assets/about.svg" alt="About Akash Suresh Dhanwate: B.Tech AI and Data Science at Sanjivani University, Maharashtra, India. Building GitHub Metrics; learning ML and statistics; focused on full-stack development and DSA. Long-term goal: software or ML engineering at Google or Microsoft. Iron Man fan." width="100%">
-</picture>
+## About me
 
-- 🎓 **Education:** B.Tech in Artificial Intelligence & Data Science at **Sanjivani University**, Maharashtra, India.
-- 🛠️ **Currently Building:** [**GitHub Metrics**](https://github-metrics.learnaids2025.workers.dev/) — full-stack developer analytics & profile comparison engine.
-- 🧠 **Focus Areas:** Full-Stack Web Engineering, Data Structures & Algorithms (C++/Java), and Applied Machine Learning.
-- 🎯 **Target:** Software Engineering (SWE) or ML Engineering roles at scale.
-- 🤝 **Status:** Open to **Software/ML Internships** and select **freelance web builds** — [reach out via email](mailto:akashdhanawate117@gmail.com).
+I'm **Akash Dhanwate**, a B.Tech student in **Artificial Intelligence & Data Science at Sanjivani University, Maharashtra**. I'm interested in the intersection of software engineering, practical ML, and products that solve everyday problems.
 
-<br />
+I build applications to make ideas tangible, then work through their architecture, algorithms, and trade-offs to understand how they actually work.
 
-## Selected Work
+- **Working on:** software products and developer tools, including Hyner and GitHub Metrics.
+- **Exploring:** applied machine learning, statistics, AI agents, and data structures & algorithms.
+- **Available for:** software / ML internships, technical collaborations, and select freelance web projects.
 
-### 01. GitHub Metrics — Developer Analytics & Comparison Platform
-<p>
-  <a href="https://github.com/Akash-Dhanwate/github-metrics">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/projects/metrics-mobile-static.svg">
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/metrics-static.svg">
-      <source media="(max-width: 600px)" srcset="./assets/projects/metrics-mobile.svg">
-      <img src="./assets/projects/metrics.svg" alt="GitHub Metrics — profiles, contribution analytics and developer comparisons. Next.js, FastAPI, TypeScript. Open the repository." width="100%">
-    </picture>
-  </a>
-</p>
+## Selected work
 
-`Next.js` · `TypeScript` · `FastAPI` · `Cloudflare Workers`  
-**Links:** [Live App ↗](https://github-metrics.learnaids2025.workers.dev/) · [Source Code ↗](https://github.com/Akash-Dhanwate/github-metrics)
+### Hyner — Business management workspace
 
----
+<img src="./profile-assets/projects/hyner.svg" alt="Hyner: business management. A conceptual receipt and confirmation illustration." width="100%">
 
-### 02. House Price Prediction — End-to-End Regression Pipeline
-<p>
-  <a href="https://github.com/Akash-Dhanwate/HousePrice-Prediction-Model">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/projects/house-price-mobile-static.svg">
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/house-price-static.svg">
-      <source media="(max-width: 600px)" srcset="./assets/projects/house-price-mobile.svg">
-      <img src="./assets/projects/house-price.svg" alt="House Price Prediction — Random Forest regression with Python, Pandas and scikit-learn. Open the repository." width="100%">
-    </picture>
-  </a>
-</p>
+A mobile workspace built to help small businesses simplify day-to-day operations, billing, quotations, inventory, and financial reporting.
 
-`Python` · `Pandas` · `scikit-learn` · `Random Forest`  
-**Links:** [Source Code ↗](https://github.com/Akash-Dhanwate/HousePrice-Prediction-Model)
+- Bill and quotation workflows, with PDF quotation generation.
+- Confirmed bill deletion with stock restoration.
+- Customizable documents and visual themes.
 
----
+`Android` · `Business Automation` · `Inventory` · `PDF Generation`
 
-### 03. Smart Notes — Fast, Local-First Note Workspace
-<p>
-  <a href="https://github.com/Akash-Dhanwate/Smart-Notes-App">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/projects/smart-notes-mobile-static.svg">
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/smart-notes-static.svg">
-      <source media="(max-width: 600px)" srcset="./assets/projects/smart-notes-mobile.svg">
-      <img src="./assets/projects/smart-notes.svg" alt="Smart Notes — create, pin and search notes with JavaScript, CSS and localStorage. Open the repository." width="100%">
-    </picture>
-  </a>
-</p>
+<!-- Replace the following repository index link with Hyner's direct public repository/release link when available. -->
+[Explore my repositories ↗](https://github.com/Akash-Dhanwate?tab=repositories)
 
-`JavaScript` · `CSS3` · `Web Storage API`  
-**Links:** [Source Code ↗](https://github.com/Akash-Dhanwate/Smart-Notes-App)
+### GitHub Metrics — Developer analytics and comparison
 
-<br />
+<a href="https://github.com/Akash-Dhanwate/github-metrics"><img src="./profile-assets/projects/metrics.svg" alt="GitHub Metrics: developer analytics. Conceptual dashboard illustration." width="100%"></a>
 
-## Engineering Toolkit
+A full-stack platform for exploring developer profiles, contribution activity, and comparing GitHub accounts.
 
-| Domain | Stack & Tooling |
+`Next.js` · `TypeScript` · `FastAPI` · `Cloudflare Workers`
+
+[Live app ↗](https://github-metrics.learnaids2025.workers.dev/) · [Source code ↗](https://github.com/Akash-Dhanwate/github-metrics)
+
+### House Price Prediction — End-to-end regression pipeline
+
+<a href="https://github.com/Akash-Dhanwate/HousePrice-Prediction-Model"><img src="./profile-assets/projects/house-price.svg" alt="House Price Prediction: regression pipeline. Conceptual regression chart, not model results." width="100%"></a>
+
+An applied machine learning project that uses a Random Forest regression model to estimate house prices.
+
+`Python` · `Pandas` · `scikit-learn` · `Random Forest`
+
+[Source code ↗](https://github.com/Akash-Dhanwate/HousePrice-Prediction-Model)
+
+### Smart Notes — Local-first note workspace
+
+<a href="https://github.com/Akash-Dhanwate/Smart-Notes-App"><img src="./profile-assets/projects/smart-notes.svg" alt="Smart Notes: local-first workspace. Conceptual notebook illustration." width="100%"></a>
+
+A lightweight, browser-based workspace for creating, pinning, and searching notes using local browser storage.
+
+`JavaScript` · `CSS3` · `Web Storage API`
+
+[Source code ↗](https://github.com/Akash-Dhanwate/Smart-Notes-App)
+
+[See all repositories ↗](https://github.com/Akash-Dhanwate?tab=repositories)
+
+## Engineering toolkit
+
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | Python, Java, C++, JavaScript, TypeScript |
-| **Web & APIs** | React, Next.js, FastAPI, Tailwind CSS, HTML5, CSS3 |
-| **Data & ML** | NumPy, Pandas, scikit-learn, PyTorch *(learning)* |
-| **Infra & Tools** | Git, GitHub, Linux, Cloudflare, Render |
+| Programming | Python · Java · C++ · JavaScript · TypeScript |
+| Web & APIs | React · Next.js · FastAPI · HTML5 · CSS3 · Tailwind CSS |
+| Data & ML | NumPy · Pandas · scikit-learn · PyTorch (learning) |
+| Tools & deployment | Git · GitHub · Linux · Cloudflare · Render |
 
-<details>
-<summary><b>View Visual Skill Tiles</b></summary>
-<br />
+## Developer programs
 
-**Languages**
-<p>
-  <img src="./assets/skills/python.svg" alt="Python skill logo" width="84" height="92">
-  <img src="./assets/skills/java.svg" alt="Java tooling logo, represented by OpenJDK" width="84" height="92">
-  <img src="./assets/skills/cplusplus.svg" alt="C++ programming skill logo" width="84" height="92">
-  <img src="./assets/skills/javascript.svg" alt="JavaScript skill logo" width="84" height="92">
-  <img src="./assets/skills/typescript.svg" alt="TypeScript skill logo" width="84" height="92">
-</p>
+- **NVIDIA 6G Developer Program** — selected participant.
+- **Sanjivani University** — B.Tech, Artificial Intelligence & Data Science.
 
-**Web & APIs**
-<p>
-  <img src="./assets/skills/html5.svg" alt="HTML5 web development logo" width="84" height="92">
-  <img src="./assets/skills/css3.svg" alt="CSS3 skill tile with the CSS logo" width="84" height="92">
-  <img src="./assets/skills/react.svg" alt="React skill logo" width="84" height="92">
-  <img src="./assets/skills/nextjs.svg" alt="Next.js skill logo" width="84" height="92">
-  <img src="./assets/skills/fastapi.svg" alt="FastAPI skill logo" width="84" height="92">
-  <img src="./assets/skills/tailwind.svg" alt="Tailwind CSS skill logo" width="84" height="92">
-</p>
+## Currently exploring
 
-**Data & Machine Learning**
-<p>
-  <img src="./assets/skills/numpy.svg" alt="NumPy skill logo" width="84" height="92">
-  <img src="./assets/skills/pandas.svg" alt="Pandas skill logo" width="84" height="92">
-  <img src="./assets/skills/scikit-learn.svg" alt="scikit-learn skill logo" width="84" height="92">
-  <img src="./assets/skills/pytorch.svg" alt="PyTorch logo — learning" width="84" height="92">
-</p>
+```yaml
+focus:
+  - Applied AI and machine learning
+  - Statistics and model evaluation
+  - Data structures and algorithms
+  - Full-stack software engineering
+  - AI-powered automation
 
-**Tools & Deployment**
-<p>
-  <img src="./assets/skills/git.svg" alt="Git tooling logo" width="84" height="92">
-  <img src="./assets/skills/github.svg" alt="GitHub development tooling logo" width="84" height="92">
-  <img src="./assets/skills/linux.svg" alt="Linux tooling logo" width="84" height="92">
-  <img src="./assets/skills/cloudflare.svg" alt="Cloudflare deployment tooling logo" width="84" height="92">
-  <img src="./assets/skills/render.svg" alt="Render deployment tooling logo" width="84" height="92">
-</p>
-</details>
+goal: Build useful, reliable software and understand
+      the engineering decisions behind it.
+```
 
-<br />
+## Contribution activity
 
-## Activity & Contribution Trail
-
-<details open>
-<summary><b>Contribution Snake & Snapshot</b></summary>
-<br />
-
+<!-- Existing contribution files are generated/stored in your profile repo's output/ folder.
+     Keep that folder and its existing workflow when installing this README. -->
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./output/github-snake-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./output/github-snake-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./output/github-snake-dark.svg">
-  <img src="./output/github-snake.svg" alt="A stored snapshot of Akash Dhanwate’s public contribution history, animated as a snake." width="100%">
+  <img src="./output/github-snake.svg" alt="Stored public GitHub contribution-history visualization" width="100%">
 </picture>
 
-[Live GitHub Activity ↗](https://github.com/Akash-Dhanwate?tab=overview) · [Snapshot Provenance](./output/snapshot.json)
-</details>
+[View GitHub activity ↗](https://github.com/Akash-Dhanwate?tab=overview) · [Snapshot provenance](./output/snapshot.json)
 
-<br />
+## Let's connect
 
-<!-- Footer Banner -->
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg">
-  <img src="./assets/footer-static.svg" alt="Keep asking. Keep building. — Akash Dhanwate" width="100%">
-</picture>
+I'm interested in opportunities to learn from experienced engineers and contribute to useful software products.
+
+[Portfolio](https://akash-signal-lab.akash-0680.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/4kashdhanwate) · [Email](mailto:akashdhanawate117@gmail.com)
+
+<img src="./profile-assets/footer.svg" alt="Keep building. Keep asking. Keep learning." width="100%">
